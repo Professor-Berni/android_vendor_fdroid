@@ -1,4 +1,4 @@
 # FDroid
 -app/org.fdroid.fdroid_2000053.apk:app/F-Droid.apk;PRESIGNED
--app/com.aurora.store_77.apk:app/AuroraStore.apk;PRESIGNED
+-app/com.aurora.store_78.apk:app/AuroraStore.apk;PRESIGNED
 -priv-app/org.fdroid.fdroid.privileged_2130.apk:priv-app/FDroidPrivilegedExtension.apk;PRESIGNED
